@@ -26,7 +26,14 @@ const Projects = () => {
         />
         <ProjectBox
           projectPhoto={sportsTravel}
-          stack={["JavaScript ", "Full Stack ", "OpenAI ", "GenAI ", "REST API "]}
+          stack={[
+            "NestJS ",
+            "JavaScript ",
+            "Full Stack ",
+            "OpenAI ",
+            "GenAI ",
+            "REST API ",
+          ]}
           projectName="SportsTravelPlatform"
         />
         <ProjectBox

@@ -80,7 +80,7 @@ const About = () => {
           <div className="careerCard">
             <h3>Back End Developer</h3>
             <h4>Ecfile Solutions · Full-time</h4>
-            <p className="careerMeta">Jun 2023 – Nov 2025 · Chennai, India</p>
+            <p className="careerMeta">Jun 2023 – Apr 2025 · Chennai, India</p>
             <ul>
               <li>
                 Developed and maintained secure, scalable RESTful APIs using
@@ -125,7 +125,7 @@ const About = () => {
           <div className="careerCard">
             <h3>B.Sc. in Computer Science</h3>
             <h4>Alagappa University, Karaikudi</h4>
-            <p className="careerMeta">Jun 2021 – Mar 2024 · Grade: 78%</p>
+            <p className="careerMeta">Jun 2021 – Mar 2024 · Grade: 74%</p>
           </div>
           <div className="careerCard">
             <h3>Full Stack Web Development</h3>
@@ -139,16 +139,16 @@ const About = () => {
         </h2>
         <div className="careerGrid">
           <div className="careerCard">
-            <h3>Edureka Certified Java Developer</h3>
-            <h4>Edureka · Issued Feb 2022</h4>
-            <p className="careerMeta">Credential ID: XJFKULMX</p>
+            <h3>Masai (Full Stack) &amp; Edureka (Java Full Stack)</h3>
+            <h4>Verified Technical Certifications</h4>
+            <p className="careerMeta">Full Stack Web Development · Java Full Stack</p>
             <a
               className="careerLink"
               href="https://drive.google.com/file/d/1ZAbcV4dH9bAiLCpJTywVavdIQ37Ajuks/view"
               target="_blank"
               rel="noopener noreferrer"
             >
-              View Credential
+              View Certifications
             </a>
           </div>
         </div>
