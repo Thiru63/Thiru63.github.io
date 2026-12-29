@@ -398,6 +398,15 @@ b {
   font-weight: bold;
 }
 
+.AboutText a.homeResumeBtn {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.AboutText a.homeResumeBtn:hover {
+  color: #f9004d;
+}
+
 .Avatar {
   width: 280px;
 }
