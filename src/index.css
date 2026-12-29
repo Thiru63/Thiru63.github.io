@@ -164,64 +164,92 @@ b {
 @media (max-width: 900px) {
   .Navbar {
     width: 100%;
+    padding: 0 16px;
+  }
+
+  .Logo {
+    padding-left: 0;
   }
 
   .NavbarLinks {
-    font-size: 18px;
+    font-size: 16px;
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
     align-items: stretch;
     position: fixed;
-    inset: 0 0 0 40%;
-    gap: 0;
-    background-color: #f9004d;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: auto;
+    width: min(260px, 78vw);
     height: 100vh;
-    padding: 96px 20px 24px;
+    height: 100dvh;
+    gap: 0;
+    margin: 0;
+    padding: 76px 14px 20px;
+    background-color: #141418;
+    border-left: 2px solid #f9004d;
     box-sizing: border-box;
-    box-shadow: -8px 0 24px rgba(0, 0, 0, 0.45);
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.65);
+    overflow-y: auto;
     transform: translateX(100%);
-    transition: transform 0.35s ease;
+    transition: transform 0.3s ease;
     z-index: 3;
   }
 
   .NavbarLinks li {
     width: 100%;
+    flex: 0 0 auto;
     padding: 0;
     margin: 0;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   }
 
   .NavbarLinks li:last-child {
     border-bottom: none;
-    margin-top: 8px;
+    margin-top: 12px;
   }
 
   .NavbarLinks a {
+    display: flex;
     width: 100%;
     box-sizing: border-box;
-    justify-content: center;
-    gap: 8px;
-    padding: 14px 12px;
-    color: #ffffff;
-    font-weight: 600;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    margin: 0;
+    line-height: 1.25;
+    color: #e7e7e7;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
   }
 
-  .NavbarLinks a:hover {
-    background-color: rgba(0, 0, 0, 0.15);
-    border-radius: 6px;
+  .NavbarLinks a:hover,
+  .NavbarLinks a:active {
+    background-color: rgba(249, 0, 77, 0.14);
+    color: #ffffff;
   }
 
   .NavbarLinks a::after {
     display: none;
   }
 
-  .NavbarLinks button {
-    width: 100%;
-    display: block;
-    background: transparent;
-    border: none;
-    padding: 0;
+  .NavbarLinks a.navResumeLink {
+    justify-content: center;
+    background-color: #f9004d;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 11px 14px;
+  }
+
+  .NavbarLinks a.navResumeLink:hover {
+    background-color: #d90043;
+    color: #ffffff;
   }
 
   .showNavbar {
@@ -232,7 +260,7 @@ b {
     display: block;
     position: fixed;
     inset: 0;
-    background-color: rgba(0, 0, 0, 0.55);
+    background-color: rgba(0, 0, 0, 0.6);
     z-index: 2;
   }
 
@@ -241,7 +269,6 @@ b {
     position: relative;
     z-index: 4;
     padding: 5px;
-    padding-right: 7%;
     cursor: pointer;
   }
 
@@ -350,9 +377,6 @@ b {
 @media (max-width: 500px) {
   .HomePage {
     min-height: 70vh;
-  }
-  .NavbarLinks {
-    inset: 0 0 0 30%;
   }
   .HomeText h1 {
     font-weight: 500;
@@ -836,6 +860,101 @@ footer h4 {
 .stats-second > div {
   flex: 1 1 320px;
   max-width: 480px;
+}
+
+.ghCustomCard {
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 2px solid #f9004d;
+  border-radius: 12px;
+  padding: 20px 22px;
+  min-height: 205px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.ghLoading {
+  color: #c2c1c2;
+  font-size: 14px;
+}
+
+.ghLangList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ghLangBar {
+  display: flex;
+  width: 100%;
+  height: 12px;
+  border-radius: 999px;
+  overflow: hidden;
+  background-color: #2b2b36;
+}
+
+.ghLangGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 16px;
+  text-align: left;
+}
+
+.ghLangItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #e7e7e7;
+}
+
+.ghLangDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.ghLangName {
+  flex: 1;
+}
+
+.ghLangPct {
+  color: #c2c1c2;
+  font-weight: 600;
+}
+
+.ghStatsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 8px;
+}
+
+.ghStatItem {
+  background-color: rgba(255, 255, 255, 0.04);
+  border-radius: 8px;
+  padding: 12px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.ghStatIcon {
+  color: #f9004d;
+  font-size: 18px;
+}
+
+.ghStatVal {
+  font-size: 22px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.ghStatLabel {
+  font-size: 12px;
+  color: #c2c1c2;
 }
 .stats-third {
   margin: 2.5rem auto 0;
