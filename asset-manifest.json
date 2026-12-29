@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.39dbe0dc.css",
-    "main.js": "/static/js/main.1669de28.js",
+    "main.js": "/static/js/main.06253870.js",
     "static/media/book-manager-platform.jpg": "/static/media/book-manager-platform.89b3523f280b24214372.jpg",
     "static/media/Thirumalai-E-Resume.pdf": "/static/media/Thirumalai-E-Resume.e39acb92124fa87b51a5.pdf",
     "static/media/Thirumalai-lw.jpg": "/static/media/Thirumalai-lw.6daca0dffe5017df7dad.jpg",
@@ -10,10 +10,10 @@
     "static/media/tenant-manager-app.svg": "/static/media/tenant-manager-app.755cb736ce4b6b5886b9491d3d9ceb6c.svg",
     "index.html": "/index.html",
     "main.39dbe0dc.css.map": "/static/css/main.39dbe0dc.css.map",
-    "main.1669de28.js.map": "/static/js/main.1669de28.js.map"
+    "main.06253870.js.map": "/static/js/main.06253870.js.map"
   },
   "entrypoints": [
     "static/css/main.39dbe0dc.css",
-    "static/js/main.1669de28.js"
+    "static/js/main.06253870.js"
   ]
 }
