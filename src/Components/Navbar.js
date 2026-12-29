@@ -1,63 +1,72 @@
-import React from "react";
-import { useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
-import { AiOutlineHome } from "react-icons/ai";
-import { BsPerson, BsCodeSlash } from "react-icons/bs";
-import { CgFileDocument } from "react-icons/cg";
+import React, { useEffect, useState } from "react";
 import { FaDownload } from "react-icons/fa";
-import Logo from '../images/logo.png'
-
+import Logo from "../images/logo.png";
 import pdf from "../Thirumalai-E-Resume.pdf";
-import Resume from "./Resume";
+
+const RESUME_DRIVE_URL =
+  "https://drive.google.com/file/d/1KRzvSTV18CtNyxchBJWofuRc3yZdQXQo/view?usp=sharing";
+
 const Nav = () => {
-  const [navbarblur, setnavbarblur] = useState(false);
-  const navigate = useNavigate();
-  function scrollHandler() {
-    if (window.scrollY >= 20) {
-      setnavbarblur(true);
-    } else {
-      setnavbarblur(false);
-    }
-  }
+  const [navbarblur, setNavbarblur] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
-  var showMenu = () => {
-    var bar = document.getElementsByClassName("bar");
-    var ham = document.getElementsByClassName("NavbarLinks");
-    bar[0].classList.toggle("barOne");
-    bar[1].classList.toggle("barTwo");
-    bar[2].classList.toggle("barThree");
+  useEffect(() => {
+    const scrollHandler = () => {
+      setNavbarblur(window.scrollY >= 20);
+    };
+    window.addEventListener("scroll", scrollHandler, { passive: true });
+    scrollHandler();
+    return () => window.removeEventListener("scroll", scrollHandler);
+  }, []);
 
-    ham[0].classList.toggle("showNavbar");
+  useEffect(() => {
+    const handleKeyDown = (e) => {
+      if (e.key === "Escape") {
+        setMenuOpen(false);
+      }
+    };
+    window.addEventListener("keydown", handleKeyDown);
+    return () => window.removeEventListener("keydown", handleKeyDown);
+  }, []);
+
+  const toggleMenu = () => setMenuOpen((prev) => !prev);
+  const hideMenu = () => setMenuOpen(false);
+
+  const handleResumeClick = () => {
+    window.open(RESUME_DRIVE_URL, "_blank", "noopener,noreferrer");
   };
-
-  var hideMenu = () => {
-    var bar = document.getElementsByClassName("bar");
-    var ham = document.getElementsByClassName("NavbarLinks");
-    bar[0].classList.remove("barOne");
-    bar[1].classList.remove("barTwo");
-    bar[2].classList.remove("barThree");
-    ham[0].classList.remove("showNavbar");
-  };
-
-  window.addEventListener("scroll", scrollHandler);
 
   return (
     <nav id="nav-menu" className={navbarblur ? "Navbar blur" : "Navbar"}>
-      <h1
-        title="Reload"
-        onClick={() => window.location.reload(true)}
-        className="Logo"
+      <a href="#home" title="Back to top" className="Logo" onClick={hideMenu}>
+        <img src={Logo} alt="Thiru logo" />
+      </a>
+
+      <button
+        type="button"
+        className="Hamburger"
+        onClick={toggleMenu}
+        aria-label={menuOpen ? "Close navigation menu" : "Open navigation menu"}
+        aria-expanded={menuOpen}
+        aria-controls="primary-navigation"
       >
-       <img src={Logo} alt="trydo"/>
-      </h1>
+        <span className={menuOpen ? "bar barOne" : "bar"}></span>
+        <span className={menuOpen ? "bar barTwo" : "bar"}></span>
+        <span className={menuOpen ? "bar barThree" : "bar"}></span>
+      </button>
 
-      <div className="Hamburger" onClick={showMenu}>
-        <span className="bar"></span>
-        <span className="bar"></span>
-        <span className="bar"></span>
-      </div>
+      {menuOpen && (
+        <div
+          className="navBackdrop"
+          onClick={hideMenu}
+          aria-hidden="true"
+        />
+      )}
 
-      <ul className="NavbarLinks">
+      <ul
+        id="primary-navigation"
+        className={menuOpen ? "NavbarLinks showNavbar" : "NavbarLinks"}
+      >
         <li onClick={hideMenu}>
           <a href="#home" className="nav-link home">
             Home
@@ -83,28 +92,18 @@ const Nav = () => {
             Contact
           </a>
         </li>
-
         <li onClick={hideMenu}>
-          <button
-            id="resume-button-1"
-            style={{
-              background: "transparent",
-              color: "white",
-              border: "0px solid white",
-              fontSize: "Large",
-            }}
+          <a
+            href={pdf}
+            id="resume-link-1"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="nav-link resume navResumeLink"
+            onClick={handleResumeClick}
+            download="Thirumalai-E-Resume.pdf"
           >
-            <a
-              href={pdf}
-              id="resume-link-1"
-              target="_blank"
-              class="nav-link resume"
-              onClick={() => window.open("https://drive.google.com/file/d/1KRzvSTV18CtNyxchBJWofuRc3yZdQXQo/view?usp=sharing","_blank")}
-              download="Thirumalai-E-Resume.pdf"
-            >
-              Resume <FaDownload />
-            </a>
-          </button>
+            Resume <FaDownload />
+          </a>
         </li>
       </ul>
     </nav>

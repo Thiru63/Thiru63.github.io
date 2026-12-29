@@ -1,76 +1,67 @@
 import React from "react";
-import {
-  FaGithub,
-  FaPhone,
-  FaLinkedin,
-  FaMailBulk,
-  FaMapPin,
-  FaEnvelope,
-} from "react-icons/fa";
+import { FaGithub, FaPhone, FaLinkedin, FaEnvelope } from "react-icons/fa";
 
 const Contact = () => {
   return (
-    <>
+    <section id="contact-section" aria-label="Contact information">
       <div style={{ textAlign: "center" }}>
-        <h1>
-          <b style={{ fontSize: "36px", color: "white" }}>Contact</b>
+        <h1 className="projectHeading" style={{ marginTop: "40px", paddingBottom: "20px" }}>
+          <b>Contact</b>
         </h1>
       </div>
-      <br></br>
-      <br></br>
-      <section id="contact">
+      <div id="contact">
         <div className="contactCard" id="contact-email">
           <h2>
             <FaEnvelope />
           </h2>
           <h2>Gmail</h2>
-          <h3>sureshganga12007@gmail.com</h3>
-          <button className="projectbtn">mail me</button>
+          <h3>thirumalaie.murugan@gmail.com</h3>
+          <a className="projectbtn contactBtn" href="mailto:thirumalaie.murugan@gmail.com">
+            Mail me
+          </a>
         </div>
         <div className="contactCard" id="contact-linkedin">
           <h2>
             <FaLinkedin />
           </h2>
-          <h2>linkedin</h2>
-          <h3>thirumalai-web-developer/</h3>
-          <button className="projectbtn">
-            <a
-              style={{ textDecoration: "none", color: "white" }}
-              href="https://www.linkedin.com/in/thirumalai-web-developer/"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Connect
-            </a>
-          </button>
+          <h2>LinkedIn</h2>
+          <h3>linkedin.com/in/thiru63</h3>
+          <a
+            className="projectbtn contactBtn"
+            href="https://www.linkedin.com/in/thiru63/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Connect
+          </a>
         </div>
         <div className="contactCard" id="contact-phone">
           <h2>
             <FaPhone />
           </h2>
           <h2>Phone</h2>
-          <h3>+916382176848</h3>
-          <button className="projectbtn"> Contact</button>
+          <h3>+91 6382176848</h3>
+          <a className="projectbtn contactBtn" href="tel:+916382176848">
+            Call
+          </a>
         </div>
-        <div class="contactCard" id="contact-github">
+        <div className="contactCard" id="contact-github">
           <h2>
             <FaGithub />
           </h2>
-          <h2>Github</h2>
-          <h3>https://github.com/Thiru63</h3>
-          <button className="projectbtn">
-            <a
-              style={{ textDecoration: "none", color: "white" }}
-              href="https://github.com/Thiru63"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Visit
-            </a>{" "}
-          </button>
+          <h2>GitHub</h2>
+          <h3>github.com/Thiru63</h3>
+          <a
+            className="projectbtn contactBtn"
+            href="https://github.com/Thiru63"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Visit
+          </a>
         </div>
-      </section>
-    </>
+      </div>
+    </section>
   );
 };
 

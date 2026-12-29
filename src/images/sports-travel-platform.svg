@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141418"/>
+      <stop offset="100%" stop-color="#1f1620"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f9004d"/>
+      <stop offset="100%" stop-color="#ff4d7d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" rx="16" fill="url(#bg)"/>
+  <!-- Header bar -->
+  <rect x="24" y="20" width="752" height="44" rx="10" fill="#23232b" stroke="#333340"/>
+  <circle cx="46" cy="42" r="6" fill="#f9004d"/>
+  <text x="64" y="47" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="700">Sports Travel Platform</text>
+  <rect x="615" y="30" width="72" height="24" rx="12" fill="url(#accent)"/>
+  <text x="651" y="46" fill="#ffffff" font-family="Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle">AI Advisor</text>
+  <rect x="698" y="30" width="62" height="24" rx="12" fill="#2f2f3b" stroke="#444455"/>
+  <text x="729" y="46" fill="#d4d4df" font-family="Arial, sans-serif" font-size="11" text-anchor="middle">Admin</text>
+
+  <!-- Main package cards -->
+  <rect x="24" y="84" width="496" height="342" rx="12" fill="#1e1e26" stroke="#2e2e3a"/>
+  <text x="44" y="114" fill="#ffffff" font-family="Arial, sans-serif" font-size="15" font-weight="700">Featured Sports Packages</text>
+
+  <!-- Card 1 -->
+  <rect x="44" y="132" width="218" height="128" rx="10" fill="#262632" stroke="#f9004d" stroke-opacity="0.6"/>
+  <rect x="44" y="132" width="218" height="52" rx="10" fill="#321826"/>
+  <text x="58" y="164" fill="#ff6b93" font-family="Arial, sans-serif" font-size="13" font-weight="700">F1 GRAND PRIX</text>
+  <text x="58" y="206" fill="#ffffff" font-family="Arial, sans-serif" font-size="13" font-weight="700">Monaco Race Weekend</text>
+  <text x="58" y="226" fill="#a8a8b8" font-family="Arial, sans-serif" font-size="11">4 Days · Hotel + Paddock</text>
+  <rect x="58" y="236" width="84" height="14" rx="7" fill="#f9004d" fill-opacity="0.2"/>
+  <text x="100" y="247" fill="#ff6b93" font-family="Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">QUOTE READY</text>
+
+  <!-- Card 2 -->
+  <rect x="282" y="132" width="218" height="128" rx="10" fill="#262632" stroke="#3a3a4a"/>
+  <rect x="282" y="132" width="218" height="52" rx="10" fill="#1d2b3a"/>
+  <text x="296" y="164" fill="#6fb7ff" font-family="Arial, sans-serif" font-size="13" font-weight="700">PREMIER LEAGUE</text>
+  <text x="296" y="206" fill="#ffffff" font-family="Arial, sans-serif" font-size="13" font-weight="700">London Matchday Tour</text>
+  <text x="296" y="226" fill="#a8a8b8" font-family="Arial, sans-serif" font-size="11">5 Days · VIP Stadium Seats</text>
+  <rect x="296" y="236" width="70" height="14" rx="7" fill="#6fb7ff" fill-opacity="0.2"/>
+  <text x="331" y="247" fill="#6fb7ff" font-family="Arial, sans-serif" font-size="9" font-weight="700" text-anchor="middle">TRENDING</text>
+
+  <!-- Stats row -->
+  <rect x="44" y="280" width="142" height="126" rx="10" fill="#262632" stroke="#343444"/>
+  <text x="60" y="308" fill="#a8a8b8" font-family="Arial, sans-serif" font-size="11">Active Leads</text>
+  <text x="60" y="346" fill="#ffffff" font-family="Arial, sans-serif" font-size="30" font-weight="700">128</text>
+  <rect x="60" y="366" width="110" height="8" rx="4" fill="#343444"/>
+  <rect x="60" y="366" width="84" height="8" rx="4" fill="url(#accent)"/>
+
+  <rect x="201" y="280" width="142" height="126" rx="10" fill="#262632" stroke="#343444"/>
+  <text x="217" y="308" fill="#a8a8b8" font-family="Arial, sans-serif" font-size="11">Packages</text>
+  <text x="217" y="346" fill="#ffffff" font-family="Arial, sans-serif" font-size="30" font-weight="700">24</text>
+  <rect x="217" y="366" width="110" height="8" rx="4" fill="#343444"/>
+  <rect x="217" y="366" width="68" height="8" rx="4" fill="#6fb7ff"/>
+
+  <rect x="358" y="280" width="142" height="126" rx="10" fill="#262632" stroke="#343444"/>
+  <text x="374" y="308" fill="#a8a8b8" font-family="Arial, sans-serif" font-size="11">Conversion</text>
+  <text x="374" y="346" fill="#ffffff" font-family="Arial, sans-serif" font-size="30" font-weight="700">34%</text>
+  <rect x="374" y="366" width="110" height="8" rx="4" fill="#343444"/>
+  <rect x="374" y="366" width="54" height="8" rx="4" fill="#34d399"/>
+
+  <!-- AI Trip Advisor Panel -->
+  <rect x="540" y="84" width="236" height="342" rx="12" fill="#1e1e26" stroke="#f9004d" stroke-opacity="0.7"/>
+  <text x="560" y="114" fill="#ffffff" font-family="Arial, sans-serif" font-size="14" font-weight="700">AI Trip Advisor</text>
+  <rect x="560" y="132" width="196" height="58" rx="10" fill="#2a2a36"/>
+  <text x="574" y="154" fill="#d4d4df" font-family="Arial, sans-serif" font-size="11">Plan a 4-day F1 trip</text>
+  <text x="574" y="172" fill="#d4d4df" font-family="Arial, sans-serif" font-size="11">with hotel &amp; flights.</text>
+
+  <rect x="560" y="204" width="196" height="114" rx="10" fill="#311a26" stroke="#f9004d" stroke-opacity="0.5"/>
+  <text x="574" y="228" fill="#ff6b93" font-family="Arial, sans-serif" font-size="10" font-weight="700">AI RECOMMENDATION</text>
+  <text x="574" y="250" fill="#f3f3f7" font-family="Arial, sans-serif" font-size="11">• Grandstand tickets</text>
+  <text x="574" y="268" fill="#f3f3f7" font-family="Arial, sans-serif" font-size="11">• 4-star harbor hotel</text>
+  <text x="574" y="286" fill="#f3f3f7" font-family="Arial, sans-serif" font-size="11">• Airport transfers</text>
+  <text x="574" y="304" fill="#f3f3f7" font-family="Arial, sans-serif" font-size="11">• Instant quote ready</text>
+
+  <rect x="560" y="356" width="196" height="40" rx="20" fill="#2a2a36" stroke="#444455"/>
+  <text x="578" y="380" fill="#8f8fa3" font-family="Arial, sans-serif" font-size="11">Ask AI advisor...</text>
+  <circle cx="736" cy="376" r="13" fill="url(#accent)"/>
+</svg>

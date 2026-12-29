@@ -1,69 +1,157 @@
 import React from "react";
-import Skills from "./Skills.js";
-import Tilt from "react-parallax-tilt";
-import Lottie from "lottie-react";
-import { pro } from "../Components/pro.jsx";
-import Coder from "../LottieFiles/coder.json";
-import { BsBootstrap } from "react-icons/bs";
-import { FaDownload } from "react-icons/fa";
+import { FaDownload, FaBriefcase, FaGraduationCap, FaCertificate } from "react-icons/fa";
 import pdf from "../Thirumalai-E-Resume.pdf";
-import Thiru from '../images/Thirumalai-lb.png'
+import Thiru from "../images/Thirumalai-lw.jpg";
 
+const RESUME_DRIVE_URL =
+  "https://drive.google.com/file/d/1KRzvSTV18CtNyxchBJWofuRc3yZdQXQo/view?usp=sharing";
 
 const About = () => {
+  const handleResumeClick = () => {
+    window.open(RESUME_DRIVE_URL, "_blank", "noopener,noreferrer");
+  };
+
   return (
-    <section className="AboutPage about section" id="about">
-      <br></br>
-      <br></br>
-      <br></br>
-      <div>
-        <img src={Thiru} style={{ width: "50%" ,borderRadius:"20px"}} alt="Thirumalai"></img>
-      </div>
-      <div className="AboutText" id="user-detail-intro">
-        <h1 className="AboutTextHeading main-title">About Me</h1>
-        <p>
-          Hi, i am <b>Thirumalai E</b> and I am from Kallakurichi, Tamil Nadu, India. I'm a{" "}
-          <b>
-            Proficient in MERN Stack
-            JavaScript,Java,HTML,CSS,Bootstrap,Express,Node,MongoDB
-          </b>{" "}
-          and a working professional currently working as <b>Node js Developer</b> in{" "}
-          <b>Ecfile Solutions Pvt. Ltd.</b>. <br />
-          <br />I am pursing my <b>B.Sc</b> in{" "}
-          <b>Computer Science</b> from{" "}
-          <b>Alagappa University Karaikudi</b> through distance education. I love to create
-          projects with beautiful designs, you can check out some of my work in
-          the projects section.
-          <br />
-          <br />I am <b>open</b> to new collaborations or work where I can
-          contribute and grow. Feel free to connect with me, links are in the
-          footer.
-          <br />
-          <button
-            id="resume-button-2"
-            style={{
-              background: "transparent",
-              color: "white",
-              border: "0px solid white",
-              fontSize: "Large",
-            }}
-          >
+    <section className="about section" id="about">
+      <div className="AboutPage">
+        <div>
+          <img
+            src={Thiru}
+            style={{ width: "50%", borderRadius: "20px" }}
+            alt="Thirumalai E"
+          />
+        </div>
+        <div className="AboutText" id="user-detail-intro">
+          <h1 className="AboutTextHeading main-title">About Me</h1>
+          <p>
+            Hi, I'm <b>Thirumalai E</b> from Kallakurichi, Tamil Nadu, India. I'm
+            a <b>Product Engineer &amp; Full-Stack Developer</b> with{" "}
+            <b>3+ years of software engineering experience</b> building end-to-end,
+            cloud-deployed, AI-powered, and multi-tenant SaaS products.
+            <br />
+            <br />
+            I started my career in <b>accounting</b> before transitioning into
+            backend and full-stack engineering — a path that helps me translate
+            real-world business workflows into clean, scalable software. I'm
+            currently <b>open to work</b> (On-site, Hybrid, or Remote).
+            <br />
+            <br />
             <a
               href={pdf}
               id="resume-link-2"
               target="_blank"
-              class="nav-link resume"
-              onClick={() => window.open("https://drive.google.com/file/d/1KRzvSTV18CtNyxchBJWofuRc3yZdQXQo/view?usp=sharing","_blank")}
-              download="Thirumalai-E-Resume"
+              rel="noopener noreferrer"
+              className="homeResumeBtn"
+              onClick={handleResumeClick}
+              download="Thirumalai-E-Resume.pdf"
             >
               Resume <FaDownload />
             </a>
-          </button>
-        </p>
+          </p>
+        </div>
       </div>
 
-      <div>
-        <pro />
+      <div className="careerContainer">
+        <h2 className="careerHeading">
+          <FaBriefcase /> Experience
+        </h2>
+        <div className="careerGrid">
+          <div className="careerCard">
+            <h3>Software Engineer</h3>
+            <h4>Indo Global Holidaz · Full-time</h4>
+            <p className="careerMeta">Jan 2026 – Oct 2026 · New Delhi, India</p>
+            <ul>
+              <li>
+                Built a multi-tenant Travel SaaS platform using NestJS, Next.js,
+                PostgreSQL, and Node.js with tenant isolation and RBAC.
+              </li>
+              <li>
+                Developed core modules including CRM, Lead &amp; Customer
+                Management, Itinerary Builder, Quotation, and Booking Operations.
+              </li>
+              <li>
+                Designed PostgreSQL schemas, indexing, REST APIs, and
+                third-party integrations (email, notifications, payment gateways,
+                travel APIs).
+              </li>
+            </ul>
+          </div>
+
+          <div className="careerCard">
+            <h3>Back End Developer</h3>
+            <h4>Ecfile Solutions · Full-time</h4>
+            <p className="careerMeta">Jun 2023 – Nov 2025 · Chennai, India</p>
+            <ul>
+              <li>
+                Developed and maintained secure, scalable RESTful APIs using
+                Node.js and server-side JavaScript.
+              </li>
+              <li>
+                Designed and optimized relational database structures for faster
+                data retrieval and system efficiency.
+              </li>
+              <li>
+                Delivered backend features and adopted modern best practices to
+                improve code quality and performance.
+              </li>
+            </ul>
+          </div>
+
+          <div className="careerCard">
+            <h3>Accountant</h3>
+            <h4>Sendhoor Coffee · Full-time</h4>
+            <p className="careerMeta">Jul 2020 – Mar 2023 · Bengaluru, India</p>
+            <ul>
+              <li>
+                Managed monthly, quarterly, and annual financial statements,
+                general ledger, and corporate tax compliance (zero penalties).
+              </li>
+              <li>
+                Reconciled AP/AR and bank statements, eliminating a 5% cash flow
+                tracking variance.
+              </li>
+              <li>
+                Automated data entry pipelines, reducing weekly spreadsheet
+                processing time by 15 hours.
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <h2 className="careerHeading">
+          <FaGraduationCap /> Education
+        </h2>
+        <div className="careerGrid">
+          <div className="careerCard">
+            <h3>B.Sc. in Computer Science</h3>
+            <h4>Alagappa University, Karaikudi</h4>
+            <p className="careerMeta">Jun 2021 – Mar 2024 · Grade: 78%</p>
+          </div>
+          <div className="careerCard">
+            <h3>Full Stack Web Development</h3>
+            <h4>Masai</h4>
+            <p className="careerMeta">Jan 2023 – Feb 2024 · IT &amp; MERN Stack</p>
+          </div>
+        </div>
+
+        <h2 className="careerHeading">
+          <FaCertificate /> Certifications
+        </h2>
+        <div className="careerGrid">
+          <div className="careerCard">
+            <h3>Edureka Certified Java Developer</h3>
+            <h4>Edureka · Issued Feb 2022</h4>
+            <p className="careerMeta">Credential ID: XJFKULMX</p>
+            <a
+              className="careerLink"
+              href="https://drive.google.com/file/d/1ZAbcV4dH9bAiLCpJTywVavdIQ37Ajuks/view"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Credential
+            </a>
+          </div>
+        </div>
       </div>
     </section>
   );

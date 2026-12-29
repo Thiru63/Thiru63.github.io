@@ -1,9 +1,9 @@
 import React from "react";
 import ProjectBox from "./ProjectBox";
-import goal from "../images/goal-setter-app.png";
-import movies from "../images/movies-app.png";
-import moviestrailer from "../images/movies-trailer-app.jpg";
-
+import bookManager from "../images/book-manager-platform.jpg";
+import sportsTravel from "../images/sports-travel-platform.svg";
+import eventManagement from "../images/event-management-app.svg";
+import tenantManager from "../images/tenant-manager-app.svg";
 
 const Projects = () => {
   return (
@@ -13,21 +13,44 @@ const Projects = () => {
       </h1>
       <div className="project">
         <ProjectBox
-          projectPhoto={goal}
-          stack={[ "Redux ","React ","Node ","Express ","Mongodb "]}
-          projectName="GoalSetterApp"
+          projectPhoto={bookManager}
+          stack={[
+            "Next.js ",
+            "TypeScript ",
+            "Tailwind CSS ",
+            "Express ",
+            "MongoDB ",
+            "AI (Gemini/Groq) ",
+          ]}
+          projectName="BookManagerPlatform"
         />
         <ProjectBox
-          projectPhoto={movies}
-          stack={["React ", "CSS ", "Redux ", "HTML ","CSS ","JS "]}
-          projectName="MoviesApp"
+          projectPhoto={sportsTravel}
+          stack={["JavaScript ", "Full Stack ", "OpenAI ", "GenAI ", "REST API "]}
+          projectName="SportsTravelPlatform"
         />
         <ProjectBox
-          projectPhoto={moviestrailer}
-          stack={["HTML ", "CSS ", "JS ","React "]}
-          projectName="MoviesTrailerApp"
+          projectPhoto={eventManagement}
+          stack={[
+            "Next.js ",
+            "TypeScript ",
+            "Tailwind CSS ",
+            "Shadcn UI ",
+            "PHP API ",
+          ]}
+          projectName="EventManagementApp"
         />
-        
+        <ProjectBox
+          projectPhoto={tenantManager}
+          stack={[
+            "Kotlin ",
+            "Jetpack Compose ",
+            "Firebase ",
+            "Firestore ",
+            "Android ",
+          ]}
+          projectName="TenantManager"
+        />
       </div>
     </section>
   );

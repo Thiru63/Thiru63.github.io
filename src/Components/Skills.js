@@ -1,42 +1,78 @@
 import React from "react";
-import { CgCPlusPlus } from "react-icons/cg";
 import {
   FaReact,
   FaPython,
   FaGitAlt,
   FaGithub,
   FaNpm,
-  FaFigma,
   FaBootstrap,
   FaJava,
+  FaUsers,
+  FaLightbulb,
+  FaComments,
+  FaSyncAlt,
+  FaClock,
+  FaRocket,
+  FaBrain,
 } from "react-icons/fa";
 import { DiNodejs, DiJavascript1 } from "react-icons/di";
-import { SiExpress, SiMongodb, SiVercel } from "react-icons/si";
+import {
+  SiExpress,
+  SiMongodb,
+  SiTypescript,
+  SiNextdotjs,
+  SiNestjs,
+  SiPostgresql,
+  SiRedux,
+  SiSpringboot,
+  SiTailwindcss,
+  SiFirebase,
+  SiKotlin,
+  SiPostman,
+} from "react-icons/si";
 
 const Skills = ({ skill }) => {
   const icon = {
-    Java: <FaJava />,
     React: <FaReact />,
-    Javascript: <DiJavascript1 />,
+    "Next.js": <SiNextdotjs />,
+    Redux: <SiRedux />,
     Node: <DiNodejs />,
+    NestJS: <SiNestjs />,
     Express: <SiExpress />,
+    PostgreSQL: <SiPostgresql />,
     MongoDb: <SiMongodb />,
+    JavaScript: <DiJavascript1 />,
+    TypeScript: <SiTypescript />,
+    Java: <FaJava />,
+    "Spring Boot": <SiSpringboot />,
+    Python: <FaPython />,
+    Kotlin: <SiKotlin />,
+    "Tailwind CSS": <SiTailwindcss />,
+    Bootstrap: <FaBootstrap />,
+    Firebase: <SiFirebase />,
     Git: <FaGitAlt />,
     Github: <FaGithub />,
+    Postman: <SiPostman />,
     Npm: <FaNpm />,
-
-    Bootstrap: <FaBootstrap />,
+    "AI / LLM APIs": <FaBrain />,
+    // Soft Skills
+    Teamwork: <FaUsers />,
+    "Problem Solving": <FaLightbulb />,
+    Communication: <FaComments />,
+    Adaptability: <FaSyncAlt />,
+    "Time Management": <FaClock />,
+    "Quick Learner": <FaRocket />,
+    "Product Thinking": <FaBrain />,
   };
 
   return (
     <div title={skill} className="SkillBox skills-card">
-      <p className="skills-card-img">
-        {" "}
+      <div className="skills-card-img">
         {icon[skill]}
         <p className="skills-card-name" style={{ fontSize: "1rem" }}>
           {skill}
         </p>
-      </p>
+      </div>
     </div>
   );
 };

@@ -2,14 +2,17 @@ import React from "react";
 import Lottie from "lottie-react";
 import SpaceBoy from "../LottieFiles/SpaceBoy.json";
 import Typed from "./Typed.js";
-import Tilt from "react-parallax-tilt";
-import Avatar from "../images/Avatar.png";
-import { CiCoffeeCup } from "react-icons/ci";
-import { useNavigate } from "react-router-dom";
 import { FaDownload } from "react-icons/fa";
+import pdf from "../Thirumalai-E-Resume.pdf";
+
+const RESUME_DRIVE_URL =
+  "https://drive.google.com/file/d/1KRzvSTV18CtNyxchBJWofuRc3yZdQXQo/view?usp=sharing";
 
 const Home = () => {
-  const navigate = useNavigate();
+  const handleResumeClick = () => {
+    window.open(RESUME_DRIVE_URL, "_blank", "noopener,noreferrer");
+  };
+
   return (
     <section id="home">
       <div className="HomePage">
@@ -18,32 +21,24 @@ const Home = () => {
           <h1 id="user-detail-name">
             I'M <b>THIRUMALAI E</b>
           </h1>
+          <p className="HomeIntro">
+            Hey, I’m a full stack developer.
+          </p>
           <Typed />
+          <a
+            href={pdf}
+            id="resume-link-home"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="homeResumeBtn"
+            onClick={handleResumeClick}
+            download="Thirumalai-E-Resume.pdf"
+          >
+            Resume <FaDownload />
+          </a>
         </div>
 
         <Lottie className="illustration" animationData={SpaceBoy} loop={true} />
-      </div>
-
-      <div className="AboutPage" id="user-detail-intro">
-        <div className="AboutText">
-          <h1 className="AboutTextHeading">
-            Brief <b>introduction</b>
-          </h1>
-          <p>
-            I'm captivated by the process of transforming abstract concepts into
-            tangible websites and products. I thrive on challenges that push my
-            development skills to new heights, and I'm driven to create work
-            that I can truly be proud of
-            <br />
-            <br />I have experience with <b>Java, JavaScript</b> and i've worked
-            on a few projects in the <b>MERN</b> stack.
-            <br />I plan to learn <b>Flutter</b> in the near future. <br />
-            <br />
-          </p>
-        </div>
-        <Tilt>
-          <img className="Avatar" src={Avatar} alt="" />
-        </Tilt>
       </div>
     </section>
   );
