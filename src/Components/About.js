@@ -78,6 +78,28 @@ const About = () => {
           </div>
 
           <div className="careerCard">
+            <h3>Full Stack Developer</h3>
+            <h4>Freelance · PG Management SaaS</h4>
+            <p className="careerMeta">Apr 2025 – Dec 2025 · Remote</p>
+            <ul>
+              <li>
+                Independently built an end-to-end PG Management SaaS covering
+                property, room, tenant onboarding, rent/utility dues, and
+                complaint-tracking workflows.
+              </li>
+              <li>
+                Packaged the application into a standalone Windows executable
+                (.exe) installer for local system installation and offline-friendly
+                operations.
+              </li>
+              <li>
+                Containerized and deployed the live production environment using
+                Docker and AWS with role-based admin and tenant views.
+              </li>
+            </ul>
+          </div>
+
+          <div className="careerCard">
             <h3>Back End Developer</h3>
             <h4>Ecfile Solutions · Full-time</h4>
             <p className="careerMeta">Jun 2023 – Apr 2025 · Chennai, India</p>
